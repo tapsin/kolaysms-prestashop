@@ -1,0 +1,11 @@
+Copyright (c) 2026 Sercan TAPSIN
+
+This PrestaShop module is licensed under the Academic Free License 3.0
+(AFL-3.0), the usual license for PrestaShop modules (PrestaShop itself is OSL-3.0).
+
+The bundled KolaySms PHP client under lib/kolaysms/ was originally published
+under the MIT License (see the kolaysms-php package).
+
+The author can change this license later if needed.
+
+Full AFL-3.0 text: https://opensource.org/licenses/AFL-3.0

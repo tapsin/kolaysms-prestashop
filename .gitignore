@@ -1,0 +1,7 @@
+/vendor/
+/release/
+/scratch/
+.phpunit.result.cache
+/.router/
+*.router
+tools/ai.py
